@@ -1,0 +1,59 @@
+#################################################################
+Person 1 – Sudoku Generator / Backend | Mia
+Main focus: Generating the Sudoku board and making sure it works correctly.
+- Set up the sudoku_generator.py file.
+- Work on the SudokuGenerator class.
+- Implement valid_in_row() to check if a number already exists in a row.
+- Implement valid_in_col() to check if a number already exists in a column.
+- Implement valid_in_box() to check if a number already exists in a 3x3 box.
+- Implement is_valid() to check if a number can be placed in a specific cell.
+- Implement fill_box() to randomly fill the diagonal 3x3 boxes.
+- Work with the provided fill_remaining() and fill_values() methods.
+- Implement remove_cells() to randomly remove the correct number of cells based on difficulty.
+- Implement generate_sudoku() to generate and return the board.
+- Make sure the original completed solution is saved so the game can check answers.
+- Test that the generated boards are solvable and follow Sudoku rules.
+
+#################################################################
+Person 2 – Board / Game Functionality | Olmer
+Main focus: Making the actual game work and allowing users to play Sudoku.
+- Work on the Cell class.
+- Implement the cell values, row/column positions, and selected cell features.
+- Implement set_cell_value() and set_sketched_value().
+- Implement draw() for individual cells.
+- Work on the Board class.
+- Implement select() so users can select cells.
+- Implement click() so users can click on different cells.
+- Implement sketch() so users can enter a number before submitting it.
+- Implement place_number() so users can submit their guesses using Enter.
+- Implement clear() so users can remove their own entries.
+- Implement reset_to_original() so the board returns to its original state.
+- Implement is_full() and check_board() to determine if the puzzle is completed correctly.
+- Make sure users cannot edit the numbers that were originally generated.
+
+#################################################################
+Person 3 – PyGame Visuals / Main Program + Deliverables | Daniel
+Main focus: Making the game look good, connecting everything, and handling the final presentation.
+[]- Set up the sudoku.py main file.
+[]- Set up the PyGame window and overall game layout.
+[]- Create the Game Start screen.
+[]- Add Easy, Medium, and Hard difficulty buttons.
+[]- Connect the difficulty buttons to the Sudoku generator.
+[]- Make sure easy removes 30 cells, medium removes 40, and hard removes 50.
+[]- Create the Game-In-Progress screen.
+[]- Display the Sudoku grid with bold lines separating the 3x3 boxes.
+[]- Add the Reset, Restart, and Exit buttons.
+[]- Create the Game Won screen.
+[]- Create the Game Over screen.
+[]- Connect the screens to the actual game functionality.
+[]- Make sure the program switches screens correctly depending on what the user does.
+[]- Help test the full program and fix any visual issues.
+
+#################################################################
+Final Deliverables:
+- Put together the group report (maximum 4 pages).
+- Include team name, team members, GitHub link, video link, and the person submitting sudoku_generator.py.
+- Include the group reflection and references.
+- Organize the private GitHub repository.
+- Record a video demonstrating all required features (maximum 5 minutes).
+- Make sure all files are ready to submit.
