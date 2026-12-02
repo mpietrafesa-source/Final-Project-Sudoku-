@@ -16,8 +16,7 @@ class cell:
 
     def draw(self):
         font = pygame.font.SysFont("Arial", 36)
-        text_surface = font.render(f"{self.sketched_value}",true, (255,255,255))
+        text_surface = font.render(f"{self.sketched_value}",True, (255,255,255))
         width, height = self.screen.get_size()
         text_rect = text_surface.get_rect(center=(width*(self.col/3),height*(self.row/3)))
         self.screen.blit(text_surface, text_rect)
-        pygame.display.flip()

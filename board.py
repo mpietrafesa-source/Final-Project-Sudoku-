@@ -1,5 +1,6 @@
 import pygame
-
+from sudoku_generator import *
+from cell import *
 class board:
     def __init__(self,width, height, screen, difficulty):
         self.width = width
@@ -8,11 +9,16 @@ class board:
         self.screen = pygame.display.set_mode(size = (self.width,self.height))
         self.difficulty = difficulty
 
-    def draw(self): #create the 3x3 board with lines and cells.
+    def draw(self): #create the 9x9 board with lines and cells.
         self.screen.fill((255,255,255))
+        
+        for cell in range(1,self.width*self.height-1):
+            ...
+
         for line in range(1,4):
             pygame.draw.line(self.screen,(0,0,0),(self.width*(line/3),0),(self.width*(line/3),self.height))
             pygame.draw.line(self.screen,(0,0,0),(0,self.height*(line/3)), (self.width,self.height*(line/3)))
+            #add the lines for the inner cells
         pygame.display.flip()
 
 
