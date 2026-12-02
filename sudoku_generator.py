@@ -19,13 +19,13 @@ class SudokuGenerator:
             [0 for _ in range(row_length)]
             for _ in range(row_length)
         ]
-		self.solution = None
+        self.solution = None
 
     def get_board(self):
         return self.board
 
-	def get_solution(self):
-		"""Return a copy of the completed solution."""
+    def get_solution(self):
+        """Return a copy of the completed solution."""
         if self.solution is None:
             return None
         return [row[:] for row in self.solution]
@@ -52,7 +52,7 @@ class SudokuGenerator:
     If num is already in the specified col, return False. Otherwise, return True
     '''
     def valid_in_col(self, col, num):
-         for row in range(self.row_length):
+        for row in range(self.row_length):
             if self.board[row][col] == num:
                 return False
         return True
@@ -163,7 +163,7 @@ class SudokuGenerator:
     i.e. after fill_values has been called
     '''
     def remove_cells(self):
-         self.solution = [row[:] for row in self.board]
+        self.solution = [row[:] for row in self.board]
 
         positions = [
             (row, col)
