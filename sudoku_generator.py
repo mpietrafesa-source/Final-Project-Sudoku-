@@ -19,23 +19,17 @@ class SudokuGenerator:
             [0 for _ in range(row_length)]
             for _ in range(row_length)
         ]
-        self.solution = None
 
     def get_board(self):
         return self.board
 
-    def get_solution(self):
-        """Return a copy of the completed solution."""
-        if self.solution is None:
-            return None
-        return [row[:] for row in self.solution]
 	
     '''
 	Displays the board to the console
     '''
     def print_board(self):
         for row in self.board:
-            print(" ".join(str(num) for num in row))
+            print(row)
 
     '''
 	Determines if num is contained in the specified row (horizontal) of the board
@@ -77,11 +71,9 @@ class SudokuGenerator:
         row_start = row - row % self.box_length
         col_start = col - col % self.box_length
 
-        return (
-            self.valid_in_row(row, num)
+        return (self.valid_in_row(row, num)
             and self.valid_in_col(col, num)
-            and self.valid_in_box(row_start, col_start, num)
-        )
+            and self.valid_in_box(row_start, col_start, num))
 
     '''
     Fills the specified 3x3 box with values
@@ -102,8 +94,8 @@ class SudokuGenerator:
     These are the boxes which start at (0,0), (3,3), and (6,6)
     '''
     def fill_diagonal(self):
-        for start in range(0, self.row_length, self.box_length):
-            self.fill_box(start, start)
+        for i in range(0, self.row_length, self.box_length):
+            self.fill_box(i, i)
 
     '''
     DO NOT CHANGE
